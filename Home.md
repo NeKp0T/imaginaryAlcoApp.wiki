@@ -4,4 +4,5 @@
 [Требования](https://docs.google.com/document/d/1cZjwfgFWOtH1Scsd9lxbKoR512fbHL1xdzucy2Yj2nE/edit?usp=sharing)\
 [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2400418)\
 [Поток экранов](https://drive.google.com/file/d/1916VGcf_SkX5Y_oB9pedHiHDP_NeeEeP/view?usp=sharing)\
-[Макет](https://ninjamock.com/s/DKVVHFx)
+[Макет](https://ninjamock.com/s/DKVVHFx)\
+[Риски](https://docs.google.com/spreadsheets/d/11z_3lqSW_HPPnnNP4uGirAX6BNyXouylndhv3RcRx-c/edit?usp=sharing)
