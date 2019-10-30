@@ -6,3 +6,5 @@
 [Поток экранов](https://drive.google.com/file/d/1916VGcf_SkX5Y_oB9pedHiHDP_NeeEeP/view?usp=sharing)\
 [Макет](https://ninjamock.com/s/DKVVHFx)\
 [Риски](https://docs.google.com/spreadsheets/d/11z_3lqSW_HPPnnNP4uGirAX6BNyXouylndhv3RcRx-c/edit?usp=sharing)
+
+[ТЗ](https://docs.google.com/document/d/1q2ssrbSRXB4PmnZEF2bGUeavKFZbk9gE40x9E64GNYs/edit?usp=sharing)
