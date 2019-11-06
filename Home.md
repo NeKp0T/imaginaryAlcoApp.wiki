@@ -8,3 +8,5 @@
 [Риски](https://docs.google.com/spreadsheets/d/11z_3lqSW_HPPnnNP4uGirAX6BNyXouylndhv3RcRx-c/edit?usp=sharing)
 
 [ТЗ](https://docs.google.com/document/d/1q2ssrbSRXB4PmnZEF2bGUeavKFZbk9gE40x9E64GNYs/edit?usp=sharing)
+
+[Дополнительные требования по результатам опроса](https://docs.google.com/document/d/1mObwBtzMd1x44FLL9xiXj331hbaURod_hF26qtXo5b0/edit?usp=sharing)
