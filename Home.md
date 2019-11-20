@@ -9,4 +9,7 @@
 
 [ТЗ](https://docs.google.com/document/d/1q2ssrbSRXB4PmnZEF2bGUeavKFZbk9gE40x9E64GNYs/edit?usp=sharing)
 
+Ссылка на файлик из гантера на гугл диске, потому что у меня закончился тридцатидневный период( Извините
+[Диаграмма Ганта](https://drive.google.com/file/d/1KguT9FWWzmAvHyJGqq7LC1fMI19h2MCD/view?usp=sharing)
+
 [Дополнительные требования + промежуточные показатели](https://docs.google.com/document/d/1mObwBtzMd1x44FLL9xiXj331hbaURod_hF26qtXo5b0/edit?usp=sharing)
